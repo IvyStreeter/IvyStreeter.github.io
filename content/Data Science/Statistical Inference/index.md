@@ -1,0 +1,30 @@
+---
+title: "Statistical Inference:"
+tags:
+  - data-science
+  - statistical-inference
+source: index.rmd L532-5544
+---
+
+
+Readings from:
+An Introduction to Statistical Learning with applications in R, https://www.statlearning.com/
+
+
+## Contents
+
+- [[Data Science/Statistical Inference/Tree-Based Methods|Tree-Based Methods]]
+- [[Data Science/Statistical Inference/Unsupervised learning|Unsupervised learning]]
+- [[Data Science/Statistical Inference/Support Vector Machines|Support Vector Machines]]
+- [[Data Science/Statistical Inference/Deep Learning|Deep Learning]]
+
+%% Unpublished stubs (draft: true) — visible in Obsidian only:
+
+- [[Data Science/Statistical Inference/Why Statistical Inference|Why Statistical Inference]]
+- [[Data Science/Statistical Inference/Statistical Learning|Statistical Learning]]
+- [[Data Science/Statistical Inference/Linear Regression|Linear Regression]]
+- [[Data Science/Statistical Inference/Classification|Classification]]
+- [[Data Science/Statistical Inference/Resampling Methods|Resampling Methods]]
+- [[Data Science/Statistical Inference/Linear Model Selection and Regularization|Linear Model Selection and Regularization]]
+- [[Data Science/Statistical Inference/Moving Beyond linearity|Moving Beyond linearity]]
+%%
