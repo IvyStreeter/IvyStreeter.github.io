@@ -1,5 +1,7 @@
 ---
 title: "Weird behaviors:"
+aliases:
+  - weird-behaviors
 tags:
   - data-science
   - setup

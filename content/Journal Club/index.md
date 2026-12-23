@@ -1,5 +1,7 @@
 ---
 title: "Journal Club"
+aliases:
+  - journal-club
 tags:
   - journal-club
 source: index.rmd L57-345

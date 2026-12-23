@@ -70,6 +70,20 @@ patch[_n1[0]] = [raw[_n1[0] - 1], ""] + _blk1  # source already has a blank line
 patch[_n2[0]] = [raw[_n2[0] - 1], ""] + _blk2 + [""]
 FIXES.append(f"L{_n1[0]} and L{_n2[0]} (Bayesian Statistics → Monte Carlo Approximation): both sentences ended in ':' with nothing after them. Restored the R code, its output and the two plots (monte-carlo-example-log-odds-1.png, monte-carlo-approximation-sampling-1.png) that followed them at exactly these spots in the old site's git history (commit c8bb3f4).")
 
+# Chow 2019 (Journal Club): the captions were one figure off. There was no
+# "Figure 3" caption, so each image from Fig3.jpg on sat under the next
+# figure's caption, and Fig7.jpg was never embedded. Checked by viewing the
+# images. At the user's request each caption now gets its own image, and the
+# missing Figure 3 caption is added using the paper's own legend title
+# (PMC6527362, author manuscript), without its final period to match the rest.
+expect(316, "**Figure 4 Host-Derived CXCL9")
+for _n, _old, _new in [(317, "Fig3", "Fig4"), (320, "Fig4", "Fig5"), (323, "Fig5", "Fig6"), (326, "Fig6", "Fig7")]:
+    assert raw[_n - 1] == f"![ ](images/Chow2019/{_old}.jpg)", (_n, raw[_n - 1])
+    patch[_n] = [f"![ ](images/Chow2019/{_new}.jpg)"]
+patch[316] = ["**Figure 3 CXCR3 expressed on CD8+ T-cells is required for anti-PD-1-mediated CD8+ T cell activation**",
+              "![ ](images/Chow2019/Fig3.jpg)", "", raw[315]]
+FIXES.append("L316-326 (Journal Club, Chow 2019): captions were shifted by one (no 'Figure 3' caption; Fig7.jpg never embedded). Each caption now has its own image, and the missing Figure 3 caption was added with the paper's legend title from PMC6527362.")
+
 # L8143 '<!--' .. L8365 '-->' wraps everything from C++ to the end: it was never
 # shown on the old site. Drop the delimiters; every note from there is a draft.
 assert raw[8142].strip() == "<!--" and raw[8364].strip() == "-->", (raw[8142], raw[8364])
@@ -305,8 +319,30 @@ def last_line(sec):
         ns.append(last_line(c))
     return max(ns)
 
+# Old bookdown page names (each was named after its heading's id) -> the note
+# that heading became. Quartz's alias-redirects plugin turns each alias into
+# a redirect page, so links such as ivystreeter.com's link to
+# /ivys-digital-garden.html keep working. Immunology, Protein Engineering and
+# Sequencing keep their old address, so they need none.
+OLD_PAGES = {42: "ivys-digital-garden", 57: "journal-club",
+    63: "ninj1-mediates-plasma-membrane-rupture-during-lytic-cell-death",
+    140: "adoptive-cellular-therapy-with-t-cells-expressing-the-dendritic-cell-growth-factor-flt3l-drives-epitope-spreading-and-antitumor-immunity",
+    198: "structural-cells-are-key-regulators-of-organ-specific-immune-responses",
+    247: "genome-wide-crisprcas9-screening-reveals-ubiquitous-t-cell-cancer-targeting-via-the-monomorphic-mhc-class-i-related-protein-mr1",
+    300: "intratumoral-activity-of-the-cxcr3-chemokine-system-is-required-for-the-efficacy-of-anti-pd-1-therapy",
+    361: "data-science", 366: "setup", 375: "how-to-setup-vscode", 479: "weird-behaviors",
+    532: "statistical-inference", 5545: "bayesian-statistics", 6669: "cs50",
+    7621: "deep-learning-1", 7703: "data-mining-discovery-and-exploration"}
+for _n, _slug in OLD_PAGES.items():
+    assert raw[_n - 1].startswith("#"), (_n, raw[_n - 1])
+    assert os.path.exists(os.path.join(REPO, _slug + ".html")), _slug
+USED_ALIASES = set()
+
 def frontmatter(title, tags, draft, sec):
     fm = ["---", "title: " + json.dumps(title, ensure_ascii=False)]
+    if sec is not None and sec.line in OLD_PAGES:
+        fm += ["aliases:", "  - " + OLD_PAGES[sec.line]]
+        USED_ALIASES.add(sec.line)
     if tags:
         fm.append("tags:")
         fm += ["  - " + t for t in tags]
@@ -352,7 +388,7 @@ def emit(sec, folder, tags):
     """Write sec (level 1/2 with children -> folder/index.md, else leaf)."""
     draft = not has_content(sec) or sec.line >= COMMENT_START
     t = fname(sec.title)
-    split_children = sec.level == 1 or (sec.level == 2 and any(c.level == 3 for c in sec.children))
+    split_children = sec.level == 1 or any(c.level == sec.level + 1 for c in sec.children) and sec.level in (2, 3)
     mytags = tags + [slug_tag(sec.title)] if (sec.children and split_children) else list(tags)
     if sec.children and split_children:
         d = os.path.join(folder, t)
@@ -365,6 +401,10 @@ def emit(sec, folder, tags):
         return os.path.join(d, "index")
     shift = sec.level - 1
     body = flatten(sec, shift)
+    if t.lower() == os.path.basename(folder).lower():
+        # Quartz treats folder/folder.md as the folder's own page; keep the
+        # exact title in frontmatter but give the file a distinct name
+        t += " (subsection)"
     rel = os.path.join(folder, t + ".md")
     write(rel, frontmatter(sec.title, mytags, draft, sec) + [""] + body)
     return rel[:-3]
@@ -379,12 +419,11 @@ for s in top[1:]:
 yaml_title = re.search(r"^title:\s*'(.*)'", "\n".join(l for _, l in PREAMBLE), re.M).group(1)
 write("index.md", frontmatter(home.title, [], False, home) + ["", f"*{yaml_title}*", ""] + transform_body(home.body) + contents_block(subjects))
 
-# Images in the repo that nothing embeds, now or in git history
-write("_Unsorted/Unused images.md",
-      frontmatter("Unused images", ["unsorted"], True, None) + [
-          "", "This image is in the repo, but neither index.rmd nor any old version of the site embeds it.", "",
-          "- ![[attachments/Chow2019/Fig7.jpg]] (Journal Club → Chow 2019 paper)",
-      ])
+assert USED_ALIASES == set(OLD_PAGES), set(OLD_PAGES) - USED_ALIASES
+
+# Quartz skips an alias that is a folder page's own address (journal-club is
+# journal-club/), so /journal-club.html and /data-science.html get their
+# redirects from redirects/ in the repo, copied in by the deploy workflow.
 
 # old build settings (bookdown YAML + setup chunk + _bookdown.yml + preamble.tex), verbatim
 meta = ["", "Build settings of the old bookdown site, kept verbatim for reference. Not used by Quartz.", "",

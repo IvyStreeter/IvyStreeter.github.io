@@ -7,7 +7,8 @@ def norm(t): return re.sub(r"[^0-9a-z]+", "", t.lower())
 vault = ""
 mds = sorted(glob.glob(os.path.join(C, "**/*.md"), recursive=True))
 for f in mds:
-    vault += norm(open(f, encoding="utf-8").read())
+    # crosslink.py wraps existing words in [[target|words]]: compare the words
+    vault += norm(re.sub(r"(?<!!)\[\[[^\]|]*\|([^\]]*)\]\]", r"\1", open(f, encoding="utf-8").read()))
 miss = []
 src = open(os.path.join(REPO, "index.rmd"), encoding="utf-8").read().split("\n")
 yaml_end = [i for i, l in enumerate(src) if l.strip() == "---"][1]
