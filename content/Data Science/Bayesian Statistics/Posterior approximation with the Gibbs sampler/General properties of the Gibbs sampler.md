@@ -12,7 +12,7 @@ Vector of parameters
 $$
 \boldsymbol{\phi} = \{\phi_1, \phi_2, \ldots, \phi_p\}
 $$
- where you are interested in sampling from their joint posterior distribution (e.g. $p(\theta, \sigma^2 \mid y_1, \ldots, y_n)$ in the normal model)
+ where you are interested in sampling from their joint posterior distribution (e.g. $p(\theta, \sigma^2 \mid y_1, \ldots, y_n)$ in the [[Data Science/Bayesian Statistics/Normal Model/index|normal model]])
 
 The Gibbs sample generates this algorithm: \
 Given the starting point $\phi^{(0)} = \{\phi_1^{(0)}, \ldots, \phi_p^{(0)}\}$, for each iteration $s = 1, 2, ..., S$ each parameter using the full conditional distribution: \
@@ -38,7 +38,7 @@ $\phi^{(s)} = \{\phi_1^{(s)}, ..., \phi_p^{(s)}\}$ \
 - The next state depending on the previous state is called a **Markov property** and the sequence is called a **Markov chain**
 - Under certain mild conditions, the distribution of $\phi^{(s)}$ will converge to the target posterior $p(\phi)$, regardless of where you started.
 
-According to the Monte Carlo Approximation, as $s \to \infty$ the distribution of the samples approaches the target distribution for any region A. 
+According to the [[Data Science/Bayesian Statistics/Monte Carlo Approximation/index|Monte Carlo Approximation]], as $s \to \infty$ the distribution of the samples approaches the target distribution for any region A. 
 $$
 \text{Pr}(\phi^{(s)} \in A) \to \int_A p(\phi) d\phi
 $$
@@ -67,4 +67,4 @@ p(\phi \mid \mathbf{y}) = \frac{p(\phi)\,p(\mathbf{y} \mid \phi)}{p(\mathbf{y})}
 $$
 After this, there is no more modeling or estimation, all that is left is the posterior summary which is a description of the posterior distribution $p(\phi|y)$. This information may be posterior means, medians, modes, predictive probabilities and confidence regions.
 
-- Monte Carlo and MCMC sampling algorithms are not models. They do not generate more information and are simply approximation computational tools used to explore and and summarize a given posterior of $p(y|\phi)$. 
+- Monte Carlo and [[Data Science/Bayesian Statistics/Posterior approximation with the Gibbs sampler/Introduction to MCMC diagnostics|MCMC]] sampling algorithms are not models. They do not generate more information and are simply approximation computational tools used to explore and and summarize a given posterior of $p(y|\phi)$. 

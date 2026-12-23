@@ -8,7 +8,7 @@ source: index.rmd L6294-6343
 ---
 
 
-Sampling from the join posterior distribution of $\theta$ and $\sigma^2$ given the data $p(\theta, \sigma^2 | y_1, \ldots, y_n)$ is difficult because in the semiconjugate prior, the joint distribution is not in a standard form.
+Sampling from the join posterior distribution of $\theta$ and $\sigma^2$ given the data $p(\theta, \sigma^2 | y_1, \ldots, y_n)$ is difficult because in the [[Data Science/Bayesian Statistics/Posterior approximation with the Gibbs sampler/A semiconjugate prior distribution|semiconjugate prior]], the joint distribution is not in a standard form.
 
 Based on the Gibbs sample, instead of sampling form the join distribution directly, you can sample alternately from the conditional distributions. This allows you to generate samples from the joint posterior. Overall, this also allows Bayesian inference to estimate parameters even though the direct analytical or discrete-grid methods are infeasible.
 
@@ -55,4 +55,4 @@ The Gibbs sample procedure can now use the full conitional distributions to samp
 Each pair $(\theta^{(t)}, \sigma^{2(t)})$ after a burn-in period is (approximately) a sample from the joint posterior.
 
 - Even though you cannot sample from the joint posterior directly, you can sample from each parameter's conditional distribution.
-- By alternately sampling from these conditionals (Gibbs sampling), you generate a sequence whose stationary distribution is the desired joint posterior.
+- By alternately sampling from these conditionals ([[Data Science/Bayesian Statistics/Posterior approximation with the Gibbs sampler/Gibbs sampling|Gibbs sampling]]), you generate a sequence whose stationary distribution is the desired joint posterior.

@@ -1,5 +1,7 @@
 ---
 title: "Bayesian Statistics:"
+aliases:
+  - bayesian-statistics
 tags:
   - data-science
   - bayesian-statistics

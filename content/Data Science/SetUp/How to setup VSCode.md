@@ -1,5 +1,7 @@
 ---
 title: "How to setup VSCode"
+aliases:
+  - how-to-setup-vscode
 tags:
   - data-science
   - setup

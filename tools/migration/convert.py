@@ -319,8 +319,30 @@ def last_line(sec):
         ns.append(last_line(c))
     return max(ns)
 
+# Old bookdown page names (each was named after its heading's id) -> the note
+# that heading became. Quartz's alias-redirects plugin turns each alias into
+# a redirect page, so links such as ivystreeter.com's link to
+# /ivys-digital-garden.html keep working. Immunology, Protein Engineering and
+# Sequencing keep their old address, so they need none.
+OLD_PAGES = {42: "ivys-digital-garden", 57: "journal-club",
+    63: "ninj1-mediates-plasma-membrane-rupture-during-lytic-cell-death",
+    140: "adoptive-cellular-therapy-with-t-cells-expressing-the-dendritic-cell-growth-factor-flt3l-drives-epitope-spreading-and-antitumor-immunity",
+    198: "structural-cells-are-key-regulators-of-organ-specific-immune-responses",
+    247: "genome-wide-crisprcas9-screening-reveals-ubiquitous-t-cell-cancer-targeting-via-the-monomorphic-mhc-class-i-related-protein-mr1",
+    300: "intratumoral-activity-of-the-cxcr3-chemokine-system-is-required-for-the-efficacy-of-anti-pd-1-therapy",
+    361: "data-science", 366: "setup", 375: "how-to-setup-vscode", 479: "weird-behaviors",
+    532: "statistical-inference", 5545: "bayesian-statistics", 6669: "cs50",
+    7621: "deep-learning-1", 7703: "data-mining-discovery-and-exploration"}
+for _n, _slug in OLD_PAGES.items():
+    assert raw[_n - 1].startswith("#"), (_n, raw[_n - 1])
+    assert os.path.exists(os.path.join(REPO, _slug + ".html")), _slug
+USED_ALIASES = set()
+
 def frontmatter(title, tags, draft, sec):
     fm = ["---", "title: " + json.dumps(title, ensure_ascii=False)]
+    if sec is not None and sec.line in OLD_PAGES:
+        fm += ["aliases:", "  - " + OLD_PAGES[sec.line]]
+        USED_ALIASES.add(sec.line)
     if tags:
         fm.append("tags:")
         fm += ["  - " + t for t in tags]
@@ -396,6 +418,12 @@ for s in top[1:]:
     subjects.append((p, s.title, not has_content(s) or s.line >= COMMENT_START))
 yaml_title = re.search(r"^title:\s*'(.*)'", "\n".join(l for _, l in PREAMBLE), re.M).group(1)
 write("index.md", frontmatter(home.title, [], False, home) + ["", f"*{yaml_title}*", ""] + transform_body(home.body) + contents_block(subjects))
+
+assert USED_ALIASES == set(OLD_PAGES), set(OLD_PAGES) - USED_ALIASES
+
+# Quartz skips an alias that is a folder page's own address (journal-club is
+# journal-club/), so /journal-club.html and /data-science.html get their
+# redirects from redirects/ in the repo, copied in by the deploy workflow.
 
 # old build settings (bookdown YAML + setup chunk + _bookdown.yml + preamble.tex), verbatim
 meta = ["", "Build settings of the old bookdown site, kept verbatim for reference. Not used by Quartz.", "",

@@ -14,6 +14,11 @@ configuration:
   # Quartz's default turns on Plausible analytics; this site has no account.
   analytics: null
 plugins:
+  # aliases only hold old bookdown addresses for redirects; don't show them
+  - source: "@quartz-community/note-properties"
+    enabled: true
+    options:
+      excludedProperties: [aliases]
   # The old bookdown site rendered math with MathJax; keep the same engine.
   - source: "@quartz-community/latex"
     enabled: true

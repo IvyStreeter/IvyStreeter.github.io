@@ -53,4 +53,4 @@ int main(void)
 
 ```
 
-- Floating-point imprecision is due to the way computers represent numbers with binary. This leads to small errors in calculations, and this imprecision can be observed when calculating simple divisions, such as 1 divided by 3, which results in a long string of digits that may not be entirely accurate 
+- [[Data Science/CS50/C/Floating-Point Imprecision|Floating-point imprecision]] is due to the way computers represent numbers with binary. This leads to small errors in calculations, and this imprecision can be observed when calculating simple divisions, such as 1 divided by 3, which results in a long string of digits that may not be entirely accurate 

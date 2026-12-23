@@ -21,6 +21,6 @@ Counting all unique events can be computationally expensive, so we can use metho
 
 Hashing and training zeros 
 
-the hash function maps input data to uniformly random binary strings
+the [[Data Science/Data Mining, Discovery, and Exploration/Important words/What is a hash function, a hash table|hash function]] maps input data to uniformly random binary strings
 
 Uses geometric distribution

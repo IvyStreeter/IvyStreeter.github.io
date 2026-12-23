@@ -71,7 +71,7 @@ Neural networks have many parameters, making the landscape even more complicated
 The solution you find depends on where you start (your initial guess for the parameters).
 
 
-How Is Fitting Done? Gradient Descent
+How Is Fitting Done? [[Data Science/Deep Learning/9-12 Gradient Descent and Back Propagation|Gradient Descent]]
 The Gradient Descent Algorithm
 
 Start with an initial guess for all weights and biases (collectively called θ0).

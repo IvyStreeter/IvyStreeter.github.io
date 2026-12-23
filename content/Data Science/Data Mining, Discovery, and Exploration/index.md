@@ -1,5 +1,7 @@
 ---
 title: "Data Mining, Discovery, and Exploration"
+aliases:
+  - data-mining-discovery-and-exploration
 tags:
   - data-science
   - data-mining-discovery-and-exploration

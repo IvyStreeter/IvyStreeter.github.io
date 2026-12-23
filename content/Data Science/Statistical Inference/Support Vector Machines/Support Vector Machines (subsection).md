@@ -13,7 +13,7 @@ source: index.rmd L3041-3268
 
 
 Converting Linear to Non-Linear Classifiers
-The main idea is to start from a linear classifier (like a support vector classifier), which constructs a linear decision boundary between two classes, and find a general mechanism to convert it into a classifier that can handle non-linear boundaries between classes. The support vector machine (SVM) accomplishes this in an automatic and computationally efficient way.
+The main idea is to start from a linear classifier (like a [[Data Science/Statistical Inference/Support Vector Machines/Support Vector Classifiers|support vector classifier]]), which constructs a linear decision boundary between two classes, and find a general mechanism to convert it into a classifier that can handle non-linear boundaries between classes. The support vector machine (SVM) accomplishes this in an automatic and computationally efficient way.
 
 9.3.1 Classification with Non-Linear Decision Boundaries
 Limitations of Linear Classifiers

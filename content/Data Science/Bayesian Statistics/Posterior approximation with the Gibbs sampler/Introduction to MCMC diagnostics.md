@@ -69,7 +69,7 @@ p(\theta) = \sum_{\delta=1}^3 p(\theta|\delta)p(\delta)
 $$
 which is a mixture with three "bumps" at the group means.
 
-Monte Carlo Sampling (Independent Samples)
+[[Data Science/Bayesian Statistics/Monte Carlo Approximation/index|Monte Carlo Sampling]] (Independent Samples)
 To generate independent Monte Carlo samples from the joint distribution $p(\delta, \theta)$: \
 
 1. Sample $\delta$ from its marginal distribution. \
@@ -78,7 +78,7 @@ To generate independent Monte Carlo samples from the joint distribution $p(\delt
 
 If you repeat this process 1,000 times, you get 1,000 independent samples. Plotting a histogram of the $\theta$ values gives a good approximation to the true marginal $p(\theta)$, as shown in Figure 6.4.
 
-Gibbs Sampling (Dependent Samples, MCMC)\
+[[Data Science/Bayesian Statistics/Posterior approximation with the Gibbs sampler/Gibbs sampling|Gibbs Sampling]] (Dependent Samples, MCMC)\
 
 In contrast, to sample from the same distribution using a Gibbs sampler:\
 
@@ -123,7 +123,7 @@ Stationarity and Convergence \
 - If the chain starts in a high probability region, stationarity is achieved quickly. \
 - If not, it may take a long time, and you may not be able to tell if your chain has converged unless you use diagnostics. \ 
 - Assessing convergence is difficult because you do not know $p(\phi)$ exactly. You can check for stationarity by comparing samples from different parts of the chain. \
-- For simple models (like the normal model with semiconjugate priors), stationarity is quickly achieved. For complex, highly parameterized models, autocorrelation can be high, and mixing can be poor, so stationarity takes longer and is more difficult to diagnose. \
+- For simple models (like the [[Data Science/Bayesian Statistics/Normal Model/index|normal model]] with semiconjugate priors), stationarity is quickly achieved. For complex, highly parameterized models, autocorrelation can be high, and mixing can be poor, so stationarity takes longer and is more difficult to diagnose. \
 - Thus, it is often necessary to run the MCMC sampler for many iterations to ensure the samples you collect are representative of $p(\phi)$
 
 Mixing and Speed of Movement in Parameter Space \

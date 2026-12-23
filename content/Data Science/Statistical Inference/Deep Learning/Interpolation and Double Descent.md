@@ -99,7 +99,7 @@ Surprisingly, in some cases, these highly flexible networks still perform very w
 
 Double descent does not break the classic bias-variance trade-off; it just shows that the relationship between flexibility and error can be more complicated than a simple U-shape.
 Most regularized methods do not show double descent: Regularization (like ridge or lasso) prevents the model from interpolating the data, so you don’t see this phenomenon.
-Zero training error can sometimes be good (as with “support vector machines” or well-regularized neural networks), but it depends on the details—especially the signal-to-noise ratio.
+Zero training error can sometimes be good (as with “[[Data Science/Statistical Inference/Support Vector Machines/index|support vector machines]]” or well-regularized neural networks), but it depends on the details—especially the signal-to-noise ratio.
 In practice: It is usually safer and more reliable to use regularization, early stopping, and other techniques to avoid overfitting, rather than relying on double descent.
 The shape of the error curve can depend on how you measure “flexibility”. Depending on your choice of x-axis (e.g., number of parameters, basis functions, etc.), the error curve may not always look like a U or double descent.
 

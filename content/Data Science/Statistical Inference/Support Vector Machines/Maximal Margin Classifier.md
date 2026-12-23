@@ -80,7 +80,7 @@ $$
 The values in $x^*$ are the observed feature measurements for this new data point.
 
 The task is to use the labeled training data $\{(x_1, y_1), ..., (x_n, y_n)\}$ to build a classifier—a rule or function that, given any new observation $x^*$, predicts whether it should belong to class +1 or class -1.
-There are various methods for doing this (such as logistic regression, linear discriminant analysis, or decision trees), but this section focuses on using a separating hyperplane.
+There are various methods for doing this (such as logistic regression, linear discriminant analysis, or [[Data Science/Statistical Inference/Tree-Based Methods/The Basics of Decision Trees|decision trees]]), but this section focuses on using a separating hyperplane.
 
 A separating hyperplane is a hyperplane that perfectly divides the training data according to their class labels:
 
@@ -280,7 +280,7 @@ The optimization problem for the maximal margin classifier cannot produce a solu
 
 What Happens Next?
 While perfect separation may not be possible, we still want a classifier that performs well, ideally by finding a boundary that almost separates the classes as well as possible. This leads to the idea of relaxing the constraints of the maximal margin classifier.
-Soft Margin and the Support Vector Classifier
+Soft Margin and the [[Data Science/Statistical Inference/Support Vector Machines/Support Vector Classifiers|Support Vector Classifier]]
 
 Soft margin: Instead of requiring every point to be perfectly classified and at least margin $M$ away from the hyperplane, we allow some points to:
 

@@ -26,7 +26,7 @@ $$
 
 to estimate or predict a response variable $Y$
 
-What's unique about a neural network? While earlier models (trees, boosting, generalized additive models) also produce nonlinear predictions, a neural network is characterized by its specific architecture. The structure consists of layers of units: input, hidden, and output.
+What's unique about a neural network? While earlier models (trees, [[Data Science/Statistical Inference/Tree-Based Methods/Bagging, Random Forest, Boosting|boosting]], generalized additive models) also produce nonlinear predictions, a neural network is characterized by its specific architecture. The structure consists of layers of units: input, hidden, and output.
 
 General Model
 The neural network with a single hidden layer is described by:

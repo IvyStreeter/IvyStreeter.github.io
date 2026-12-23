@@ -83,7 +83,7 @@ Output:
 ```
 
 **Exercise 1.3.3**  
-Suppose hash-keys are drawn from the population of all nonnegative integers that are multiples of some constant $c$, and hash function $h(x)$ is $x \bmod 15$. For what values of $c$ will $h$ be a suitable hash function, i.e., a large random choice of hash-keys will be divided roughly equally into buckets?
+Suppose hash-keys are drawn from the population of all nonnegative integers that are multiples of some constant $c$, and [[Data Science/Data Mining, Discovery, and Exploration/Important words/What is a hash function, a hash table|hash function]] $h(x)$ is $x \bmod 15$. For what values of $c$ will $h$ be a suitable hash function, i.e., a large random choice of hash-keys will be divided roughly equally into buckets?
 
 Hash function: $h(x) = x \bmod 15$
 

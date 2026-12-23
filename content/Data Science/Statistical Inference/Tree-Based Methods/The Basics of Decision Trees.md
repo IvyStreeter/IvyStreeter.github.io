@@ -377,7 +377,7 @@ Deep Explanation:
 While trees are intuitive and easy to use, they often do not perform as well as more sophisticated models in terms of prediction accuracy. Reasons include:
 
 Trees make sharp splits in the data, which can lead to overfitting—fitting noise rather than signal, especially with small or noisy datasets.
-Single trees may not capture subtle relationships between variables that more flexible or ensemble methods (like random forests, boosting, or even well-tuned linear models) can exploit.
+Single trees may not capture subtle relationships between variables that more flexible or ensemble methods (like [[Data Science/Statistical Inference/Tree-Based Methods/Bagging, Random Forest, Boosting|random forests]], boosting, or even well-tuned linear models) can exploit.
 Other methods can smooth over the data, reducing variance and capturing more complex relationships, leading to better predictions on new data.
 
 2. Trees can be very non-robust. In other words, a small change in the data can cause a large change in the final estimated tree.

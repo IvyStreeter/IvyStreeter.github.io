@@ -55,7 +55,7 @@ Conjugate case $\tau_0^2 \propto \sigma^2$: \
 
 - Posterior for $\sigma^2$ is inverse-gamma.
 - Posterior for $\theta \mid \sigma^2, \text{data}$ is normal.
-- You can use Gibbs sampling directly: alternate between sampling $\sigma^2$ and $\theta$ from their standard conditional distributions.
+- You can use [[Data Science/Bayesian Statistics/Posterior approximation with the Gibbs sampler/Gibbs sampling|Gibbs sampling]] directly: alternate between sampling $\sigma^2$ and $\theta$ from their standard conditional distributions.
 
 Semiconjugate Case $\tau_0^2$ fixed: \
 - Posterior for $\theta \mid \sigma^2, \text{data}$ is still normal.

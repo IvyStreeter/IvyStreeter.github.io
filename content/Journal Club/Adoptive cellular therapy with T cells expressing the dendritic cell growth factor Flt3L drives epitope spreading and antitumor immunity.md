@@ -1,5 +1,7 @@
 ---
 title: "Adoptive cellular therapy with T cells expressing the dendritic cell growth factor Flt3L drives epitope spreading and antitumor immunity"
+aliases:
+  - adoptive-cellular-therapy-with-t-cells-expressing-the-dendritic-cell-growth-factor-flt3l-drives-epitope-spreading-and-antitumor-immunity
 tags:
   - journal-club
 source: index.rmd L140-197

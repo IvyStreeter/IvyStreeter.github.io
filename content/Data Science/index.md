@@ -1,5 +1,7 @@
 ---
 title: "Data Science"
+aliases:
+  - data-science
 tags:
   - data-science
 source: index.rmd L361-8276

@@ -1,5 +1,7 @@
 ---
 title: "NINJ1 mediates plasma membrane rupture during lytic cell death"
+aliases:
+  - ninj1-mediates-plasma-membrane-rupture-during-lytic-cell-death
 tags:
   - journal-club
 source: index.rmd L63-139
