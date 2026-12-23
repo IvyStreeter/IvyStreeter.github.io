@@ -1,5 +1,7 @@
 ---
 title: "Statistical Inference:"
+aliases:
+  - statistical-inference
 tags:
   - data-science
   - statistical-inference

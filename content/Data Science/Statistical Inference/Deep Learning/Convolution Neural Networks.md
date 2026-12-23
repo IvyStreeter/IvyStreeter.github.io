@@ -480,7 +480,7 @@ The model gives its best guesses for each image. Sometimes it gets confused, esp
 Why Use Pretrained Models?
 
 Efficiency: They save a huge amount of time and resources, since training from scratch on millions of images is expensive.
-Transfer Learning: You can use the knowledge from a pretrained model for new tasks. For example, you can use the early layers (which have learned basic shapes and textures) and only retrain the final layers for your specific problem. This process is called weight freezing: you “freeze” (don’t change) the early layer weights, and only update the last layers during training on your smaller dataset.
+[[Data Science/Deep Learning/Transfer Learning, Fine Tuning, Augmentation|Transfer Learning]]: You can use the knowledge from a pretrained model for new tasks. For example, you can use the early layers (which have learned basic shapes and textures) and only retrain the final layers for your specific problem. This process is called weight freezing: you “freeze” (don’t change) the early layer weights, and only update the last layers during training on your smaller dataset.
 
 Analogy
 

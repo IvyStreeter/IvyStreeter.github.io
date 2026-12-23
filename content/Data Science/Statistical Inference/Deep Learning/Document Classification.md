@@ -470,7 +470,7 @@ The examples shown (like document classification and time series) are just the s
 There Are Many Advanced Variations of RNNs
 1. Convolutional Networks for Sequences
 
-Sometimes, instead of using an RNN, we can use a convolutional neural network (CNN) designed for sequences.
+Sometimes, instead of using an RNN, we can use a [[Data Science/Statistical Inference/Deep Learning/Convolution Neural Networks|convolutional neural network]] (CNN) designed for sequences.
 In this approach, the sequence (like a row of word embeddings) is treated like a one-dimensional image.
 A convolution filter (a small sliding window) moves along the sequence, looking for important patterns—like phrases or groups of words—regardless of where they appear.
 This helps the model learn to recognize specific combinations of words or short sequences that are important for the task.
@@ -508,7 +508,7 @@ Example:
 Understanding the meaning of a word in a sentence often depends on both the words before and after it.
 
 
-4. Sequence-to-Sequence (Seq2Seq) Models
+4. Sequence-to-Sequence ([[Data Science/Deep Learning/Sequence Analysis, Seq2Seq Models and Machine Translation|Seq2Seq]]) Models
 
 Sometimes, you want your model to output a sequence, not just a single value.
 
@@ -539,7 +539,7 @@ Generating music or captions.
 Training and Using RNNs Is Hard — But Software Helps
 
 Training RNNs (finding the best settings for all their internal numbers) involves lots of calculations and can be slow even for powerful computers.
-Luckily, modern software (like TensorFlow, PyTorch, Keras) handles most of the complexity for you.
+Luckily, modern software (like TensorFlow, PyTorch, [[Data Science/Deep Learning/9-19 Keras|Keras]]) handles most of the complexity for you.
 This makes it possible for many people to use these powerful models without being experts in the math or programming behind them.
 
 

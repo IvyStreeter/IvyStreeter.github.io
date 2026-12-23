@@ -1,5 +1,7 @@
 ---
 title: "Genome-wide CRISPR–Cas9 screening reveals ubiquitous T cell cancer targeting via the monomorphic MHC class I-related protein MR1"
+aliases:
+  - genome-wide-crisprcas9-screening-reveals-ubiquitous-t-cell-cancer-targeting-via-the-monomorphic-mhc-class-i-related-protein-mr1
 tags:
   - journal-club
 source: index.rmd L247-299

@@ -335,14 +335,14 @@ This reduces dimensionality and can help avoid problems like multicollinearity a
 
 Classification:
 
-In classification problems (for example, deciding which category an observation belongs to), you can use the principal component scores as input features to your classifier (such as logistic regression, support vector machines, decision trees, etc.).
+In classification problems (for example, deciding which category an observation belongs to), you can use the principal component scores as input features to your classifier (such as logistic regression, [[Data Science/Statistical Inference/Support Vector Machines/index|support vector machines]], [[Data Science/Statistical Inference/Tree-Based Methods/The Basics of Decision Trees|decision trees]], etc.).
 This can help the classifier focus on the main structure in the data and ignore irrelevant details.
 
 
 
 Clustering:
 
-Clustering algorithms (like k-means) can also be applied to the matrix of principal component scores instead of the original data.
+Clustering algorithms (like [[Data Science/Statistical Inference/Unsupervised learning/Clustering methods|k-means]]) can also be applied to the matrix of principal component scores instead of the original data.
 By using just the principal component scores, you often reveal the true groupings in the data more clearly, since noise and irrelevant dimensions are reduced or removed.
 
 Using the $n \times M$ Matrix

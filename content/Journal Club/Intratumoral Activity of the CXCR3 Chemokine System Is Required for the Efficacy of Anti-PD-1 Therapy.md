@@ -1,5 +1,7 @@
 ---
 title: "Intratumoral Activity of the CXCR3 Chemokine System Is Required for the Efficacy of Anti-PD-1 Therapy"
+aliases:
+  - intratumoral-activity-of-the-cxcr3-chemokine-system-is-required-for-the-efficacy-of-anti-pd-1-therapy
 tags:
   - journal-club
 source: index.rmd L300-345

@@ -1,5 +1,7 @@
 ---
 title: "SetUp"
+aliases:
+  - setup
 tags:
   - data-science
   - setup

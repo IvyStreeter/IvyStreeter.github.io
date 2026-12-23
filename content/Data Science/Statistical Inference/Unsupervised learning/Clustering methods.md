@@ -9,7 +9,7 @@ source: index.rmd L1897-2532
 
 
 Clustering is a group of techniques used to find subgroups (clusters) within a dataset by grouping together similar observations and separating dissimilar ones. The definition of "similar" or "different" is context-dependent and relies on domain knowledge. For example, in medical data, clustering can be used to find unknown subtypes of a disease by grouping tissue samples with similar measurements.
-Clustering is an unsupervised learning problem, meaning there is no known outcome variable; the goal is to discover structure (clusters) in the data. In contrast, supervised learning tries to predict a known outcome. Both clustering and principal component analysis (PCA) simplify data, but PCA does so by reducing dimensionality and summarizing variance, while clustering finds homogeneous groups within the observations.
+Clustering is an unsupervised learning problem, meaning there is no known outcome variable; the goal is to discover structure (clusters) in the data. In contrast, supervised learning tries to predict a known outcome. Both clustering and [[Data Science/Statistical Inference/Unsupervised learning/Principal Components Analysis (PCA)|principal component analysis]] (PCA) simplify data, but PCA does so by reducing dimensionality and summarizing variance, while clustering finds homogeneous groups within the observations.
 Clustering is widely used, including in marketing for "market segmentation," where the aim is to identify groups of people likely to respond similarly to marketing strategies.
 There are many clustering methods, but two of the most common are:
 

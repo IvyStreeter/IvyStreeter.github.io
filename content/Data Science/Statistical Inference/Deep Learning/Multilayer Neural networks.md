@@ -115,7 +115,7 @@ If you have 60,000 training images and 235,000+ parameters, you must be careful 
 Forward pass: Input is passed through each layer, applying linear transformations and then nonlinear activation functions.
 Output: Final layer produces either a number (regression) or class probabilities (classification, via softmax).
 Loss calculation: Compute error using squared error (regression) or cross-entropy (classification).
-Training: Adjust weights and biases to minimize the loss, using optimization algorithms like gradient descent.
+Training: Adjust weights and biases to minimize the loss, using optimization algorithms like [[Data Science/Deep Learning/9-12 Gradient Descent and Back Propagation|gradient descent]].
 Regularization: Add penalties or use dropout to prevent overfitting.
 
 9. Generalization to Any Problem

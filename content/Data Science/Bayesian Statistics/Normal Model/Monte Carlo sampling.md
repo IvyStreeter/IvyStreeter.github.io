@@ -17,7 +17,7 @@ the marginal posterior for the variance is the inverse-gamma:
 $$
   \sigma^2 | y \sim \text{Inverse-Gamma}(\nu_n/2, \nu_n \sigma_n^2 / 2)
 $$
-but you want to discuss about $\theta$ **marginally**, not just conditionally. We can perform Monte Carlo Sampling to generate samples from the join posterior:
+but you want to discuss about $\theta$ **marginally**, not just conditionally. We can perform [[Data Science/Bayesian Statistics/Monte Carlo Approximation/index|Monte Carlo Sampling]] to generate samples from the join posterior:
 $p(\theta, \sigma^2 | y_1, ..., y_n)$
 
 1. Sample $\sigma^{2(s)}$ from its marginal posterior:\

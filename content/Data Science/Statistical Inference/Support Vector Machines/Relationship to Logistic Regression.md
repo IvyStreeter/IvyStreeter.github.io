@@ -28,7 +28,7 @@ Modern View: Deep Connections
 Despite these apparent differences, it turns out that SVMs and classical statistical methods (like logistic regression and ridge regression) are deeply related. In fact, the SVM fitting criterion can be rewritten in the familiar “loss + penalty” form that appears throughout statistics and machine learning.
 
 The SVM Objective Function
-Let’s formalize the SVM’s objective for a linear support vector classifier. The function to be learned is:
+Let’s formalize the SVM’s objective for a linear [[Data Science/Statistical Inference/Support Vector Machines/Support Vector Classifiers|support vector classifier]]. The function to be learned is:
 
 $$
 f(X) = \beta_0 + \beta_1 X_1 + \cdots + \beta_p X_p

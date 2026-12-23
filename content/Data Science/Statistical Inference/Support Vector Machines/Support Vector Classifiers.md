@@ -31,7 +31,7 @@ This means the maximal margin hyperplane is not robust: it is highly sensitive t
 Overfitting
 
 Overfitting occurs when a classifier models not only the underlying pattern but also the noise or peculiarities of the training data.
-A maximal margin classifier that fits every point (including outliers) perfectly may generalize poorly to new, unseen data because it is too closely tailored to the specifics of the training set.
+A [[Data Science/Statistical Inference/Support Vector Machines/Maximal Margin Classifier|maximal margin classifier]] that fits every point (including outliers) perfectly may generalize poorly to new, unseen data because it is too closely tailored to the specifics of the training set.
 The margin may become very small or "tiny," which indicates low confidence in the classifications.
 
 

@@ -17,7 +17,7 @@ The Bootstrap and Its Role in Bagging
 Bootstrap Overview:
 The bootstrap is a statistical technique that involves repeatedly sampling (with replacement) from a dataset to create multiple new samples, known as "bootstrap samples." Originally, the bootstrap was developed to estimate the variability (such as standard deviation or confidence intervals) of a statistic when the underlying distribution is unknown or when direct calculation is too difficult.
 
-High Variance in Decision Trees
+High Variance in [[Data Science/Statistical Inference/Tree-Based Methods/The Basics of Decision Trees|Decision Trees]]
 Variance in Statistical Models:
 Variance refers to how much a model's predictions would change if it were trained on a different dataset from the same process. High variance means small changes in the data can lead to large changes in the model.
 
@@ -435,7 +435,7 @@ $$
 $M_k$ represents the set of predicted values at the terminal nodes (leaves) of the kth tree.
 The total prediction is the sum of predictions from all $K$ trees.
 
-2. Iterative Bayesian Updating via Markov Chain Monte Carlo (MCMC)
+2. Iterative Bayesian Updating via Markov Chain Monte Carlo ([[Data Science/Bayesian Statistics/Posterior approximation with the Gibbs sampler/Introduction to MCMC diagnostics|MCMC]])
 BART uses an MCMC algorithm to sample from the posterior distribution over possible ensembles of trees. The process iteratively updates each tree, aiming to fit the residuals left by all other trees.
 
 At each MCMC iteration $b = 1, 2, \ldots, B$ and for each tree $k = 1, \ldots, K$

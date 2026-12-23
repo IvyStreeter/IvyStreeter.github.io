@@ -1,5 +1,7 @@
 ---
 title: "CS50"
+aliases:
+  - cs50
 tags:
   - data-science
   - cs50

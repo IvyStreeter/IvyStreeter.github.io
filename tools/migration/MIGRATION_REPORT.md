@@ -17,6 +17,11 @@ How the content was handled:
 - **Code output:** the output of evaluated chunks appeared only in the built HTML. It was copied into "Output:" blocks. This covers SetUp session info, Deep Learning (1 chunk), Data Mining (8 chunks) and the CS50 C compile log.
 - **Images:** moved to `content/attachments/` without changes.
 
+## Old addresses, cross-links and layout (added 2026-12-22)
+- **Old URLs:** each old bookdown page (for example `/ivys-digital-garden.html`, which ivystreeter.com links to) is listed under `aliases:` on the note its heading became, and Quartz writes a redirect page for it. `/journal-club.html` and `/data-science.html` are listed as aliases too, but Quartz skips generating their redirects because those addresses belong to folder pages. Their redirects are in `redirects/`, and the deploy workflow copies them into the site. `/immunology.html`, `/protein-engineering.html` and `/sequencing.html` need no redirect, because the same addresses still work. The Properties panel hides `aliases`.
+- **Cross-links:** `tools/migration/crosslink.py` runs after `convert.py`. It turns the first prose mention of a topic that has its own note (for example "random forests", "MCMC", "Gibbs sampling", "hash function") into a link to that note, using the same words. This produced 41 links in 28 published notes. No text was added or removed: the script checks that removing the links gives back the original note. It skips code, math, headings, tables and existing links. It also skips generic words ("Functions", "Types"), "Deep Learning" (two notes have that title), and notes that are still placeholders ("this is test"). After review by Astra and Neon, links whose target note covers a narrower or different topic were removed (mean squared error, conjugate priors, VS Code).
+- **Layout:** `quartz/styles/custom.scss` shows explorer entries at no more than two lines, spaced apart. The page you are on, and an entry under the pointer or keyboard focus, shows its full title. It also balances long page titles and shortens long breadcrumbs.
+
 ## Deliberate fixes (no wording changed)
 1. L8306–8307: one heading was split across two lines; they were joined.
 2. L6316: a display equation had `\]` but no `\[`, so it rendered as garbage on the old site. Added the `\[`.
