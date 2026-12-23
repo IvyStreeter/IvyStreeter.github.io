@@ -1,0 +1,32 @@
+# Quartz 5 configuration. Built on GitHub by quartz-community/action (see
+# .github/workflows/deploy.yml); only the settings that differ from Quartz's
+# defaults are listed here.
+extends: default
+configuration:
+  pageTitle: "Ivy's Digital Garden"
+  baseUrl: ivystreeter.github.io
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+  drafts:
+    publish: false
+  # Quartz's default turns on Plausible analytics; this site has no account.
+  analytics: null
+plugins:
+  # The old bookdown site rendered math with MathJax; keep the same engine.
+  - source: "@quartz-community/latex"
+    enabled: true
+    options:
+      renderEngine: mathjax
+    order: 80
+  - source: "@quartz-community/footer"
+    enabled: true
+    options:
+      links:
+        ivystreeter.com: https://ivystreeter.com/
+        GitHub: https://github.com/IvyStreeter/IvyStreeter.github.io
+        Discord Community: null # drop Quartz's own default footer link
+    layout:
+      position: footer
+      priority: 50

@@ -1,0 +1,7 @@
+{
+  "attachmentFolderPath": "attachments",
+  "newLinkFormat": "absolute",
+  "useMarkdownLinks": false,
+  "alwaysUpdateLinks": true,
+  "showFrontmatter": true
+}
