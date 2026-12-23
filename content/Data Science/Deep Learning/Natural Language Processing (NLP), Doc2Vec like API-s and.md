@@ -6,4 +6,4 @@ tags:
 source: index.rmd L7679-7681
 ---
 
-Large Language Models (LLMs). Deep Learning (DL) and LLMs provide sophisticated tools for analysis and representation of text. We introduce and demonstrate the most important applications of DL techniques in NLP .
+[[Data Science/Deep Learning/Large Language Models (LLMs)|Large Language Models]] (LLMs). Deep Learning (DL) and LLMs provide sophisticated tools for analysis and representation of text. We introduce and demonstrate the most important applications of DL techniques in NLP .

@@ -1,5 +1,7 @@
 ---
 title: "Data Mining, Discovery, and Exploration"
+aliases:
+  - data-mining-discovery-and-exploration
 tags:
   - data-science
   - data-mining-discovery-and-exploration
@@ -18,17 +20,17 @@ Notes from readings text readings:
 
 ## Contents
 
-- [[Data Science/Data Mining, Discovery, and Exploration/9-3 Course introduction and introduction to data mining|9/3 Course introduction and introduction to data mining]]
-- [[Data Science/Data Mining, Discovery, and Exploration/Important words|Important words]]
-- [[Data Science/Data Mining, Discovery, and Exploration/Data mining massive and streaming data|Data mining massive and streaming data]]
+- [[Data Science/Data Mining, Discovery, and Exploration/9-3 Course introduction and introduction to data mining/index|9/3 Course introduction and introduction to data mining]]
+- [[Data Science/Data Mining, Discovery, and Exploration/Important words/index|Important words]]
+- [[Data Science/Data Mining, Discovery, and Exploration/Data mining massive and streaming data/index|Data mining massive and streaming data]]
 
 %% Unpublished stubs (draft: true) — visible in Obsidian only:
 
-- [[Data Science/Data Mining, Discovery, and Exploration/Mining social-network graphs|Mining social-network graphs]]
-- [[Data Science/Data Mining, Discovery, and Exploration/Similarity search at massive scale|Similarity search at massive scale]]
-- [[Data Science/Data Mining, Discovery, and Exploration/Information retrieval for document and web search|Information retrieval for document and web search]]
-- [[Data Science/Data Mining, Discovery, and Exploration/Learning to rank for search and recommendation, Part 1|Learning to rank for search and recommendation, Part 1]]
-- [[Data Science/Data Mining, Discovery, and Exploration/Clustering Algorithms,|Clustering Algorithms,]]
-- [[Data Science/Data Mining, Discovery, and Exploration/Dimensionality reduction|Dimensionality reduction]]
-- [[Data Science/Data Mining, Discovery, and Exploration/Frequent item sets; market basket analysis|Frequent item sets; market basket analysis]]
+- [[Data Science/Data Mining, Discovery, and Exploration/Mining social-network graphs/index|Mining social-network graphs]]
+- [[Data Science/Data Mining, Discovery, and Exploration/Similarity search at massive scale/index|Similarity search at massive scale]]
+- [[Data Science/Data Mining, Discovery, and Exploration/Information retrieval for document and web search/index|Information retrieval for document and web search]]
+- [[Data Science/Data Mining, Discovery, and Exploration/Learning to rank for search and recommendation, Part 1/index|Learning to rank for search and recommendation, Part 1]]
+- [[Data Science/Data Mining, Discovery, and Exploration/Clustering Algorithms,/index|Clustering Algorithms,]]
+- [[Data Science/Data Mining, Discovery, and Exploration/Dimensionality reduction/index|Dimensionality reduction]]
+- [[Data Science/Data Mining, Discovery, and Exploration/Frequent item sets; market basket analysis/index|Frequent item sets; market basket analysis]]
 %%

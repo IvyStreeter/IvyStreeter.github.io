@@ -1,5 +1,7 @@
 ---
 title: "Ivy's Digital Garden"
+aliases:
+  - ivys-digital-garden
 source: index.rmd L42-56
 ---
 

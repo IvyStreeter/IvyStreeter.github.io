@@ -1,5 +1,7 @@
 ---
 title: "Structural cells are key regulators of organ-specific immune responses"
+aliases:
+  - structural-cells-are-key-regulators-of-organ-specific-immune-responses
 tags:
   - journal-club
 source: index.rmd L198-246

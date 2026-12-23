@@ -1,5 +1,7 @@
 ---
 title: "Deep Learning"
+aliases:
+  - deep-learning-1
 tags:
   - data-science
   - deep-learning

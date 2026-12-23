@@ -1,5 +1,7 @@
 ---
 title: "CS50"
+aliases:
+  - cs50
 tags:
   - data-science
   - cs50
@@ -10,8 +12,8 @@ source: index.rmd L6669-7620
 
 ## Contents
 
-- [[Data Science/CS50/Introduction|Introduction]]
-- [[Data Science/CS50/C|C]]
+- [[Data Science/CS50/Introduction/index|Introduction]]
+- [[Data Science/CS50/C/index|C]]
 
 %% Unpublished stubs (draft: true) — visible in Obsidian only:
 
