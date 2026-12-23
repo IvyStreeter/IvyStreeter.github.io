@@ -20,17 +20,20 @@ Affiliations with Harvard Medical School
 **Figure 2 Pre-existing Intratumoral CD8+ T Cell Population Is Sufficient for Anti-PD-1-Induced Tumor Control**
 ![[attachments/Chow2019/Fig2.jpg]]
 
-**Figure 4 Host-Derived CXCL9 Is Required for Response to Anti-PD-1**
+**Figure 3 CXCR3 expressed on CD8+ T-cells is required for anti-PD-1-mediated CD8+ T cell activation**
 ![[attachments/Chow2019/Fig3.jpg]]
 
-**Figure 5 CD103+ DC-Derived CXCL9 Is Important for the Efficacy of PD-1 Blockade**
+**Figure 4 Host-Derived CXCL9 Is Required for Response to Anti-PD-1**
 ![[attachments/Chow2019/Fig4.jpg]]
 
-**Figure 6 The Combination of Epigenetic Modulators and Anti-PD-1 Increases CXCR3 Ligand Expression and Converts Non-responders to Responders**
+**Figure 5 CD103+ DC-Derived CXCL9 Is Important for the Efficacy of PD-1 Blockade**
 ![[attachments/Chow2019/Fig5.jpg]]
 
-**Figure 7 CXCL9 and CXCL10 Expression Correlates with Response to PD-1 Blockade Therapy**
+**Figure 6 The Combination of Epigenetic Modulators and Anti-PD-1 Increases CXCR3 Ligand Expression and Converts Non-responders to Responders**
 ![[attachments/Chow2019/Fig6.jpg]]
+
+**Figure 7 CXCL9 and CXCL10 Expression Correlates with Response to PD-1 Blockade Therapy**
+![[attachments/Chow2019/Fig7.jpg]]
 
 **Summary, novelty, and main findings:**
 
