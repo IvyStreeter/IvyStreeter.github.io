@@ -41,9 +41,9 @@ B) For complicated statistical problems, there may not be an obvious solution. B
 - [[Data Science/Bayesian Statistics/Random Variables; Joint Distributions; Law of Large Numbers (LLN); Central Limit Theorem (CLT)|Random Variables; Joint Distributions; Law of Large Numbers (LLN); Central Limit Theorem (CLT)]]
 - [[Data Science/Bayesian Statistics/Common Probability Distributions; Introduction to Bayesian Inference; One-parameter Models|Common Probability Distributions; Introduction to Bayesian Inference; One-parameter Models]]
 - [[Data Science/Bayesian Statistics/Exponential Family; Frequentist Confidence Interval; Bayesian (Credible) Interval|Exponential Family; Frequentist Confidence Interval; Bayesian (Credible) Interval]]
-- [[Data Science/Bayesian Statistics/Monte Carlo Approximation|Monte Carlo Approximation]]
-- [[Data Science/Bayesian Statistics/Normal Model|Normal Model]]
-- [[Data Science/Bayesian Statistics/Posterior approximation with the Gibbs sampler|Posterior approximation with the Gibbs sampler.]]
+- [[Data Science/Bayesian Statistics/Monte Carlo Approximation/index|Monte Carlo Approximation]]
+- [[Data Science/Bayesian Statistics/Normal Model/index|Normal Model]]
+- [[Data Science/Bayesian Statistics/Posterior approximation with the Gibbs sampler/index|Posterior approximation with the Gibbs sampler.]]
 
 %% Unpublished stubs (draft: true) — visible in Obsidian only:
 
@@ -54,5 +54,5 @@ B) For complicated statistical problems, there may not be an obvious solution. B
 - [[Data Science/Bayesian Statistics/Multivariate Normal Model|Multivariate Normal Model]]
 - [[Data Science/Bayesian Statistics/Group comparisons and hierarchial modeling|Group comparisons and hierarchial modeling]]
 - [[Data Science/Bayesian Statistics/Linear Regression|Linear Regression]]
-- [[Data Science/Bayesian Statistics/Nonconjugate priors and Metropolis-Hastings algorithm|Nonconjugate priors and Metropolis-Hastings algorithm]]
+- [[Data Science/Bayesian Statistics/Nonconjugate priors and Metropolis-Hastings algorithm/index|Nonconjugate priors and Metropolis-Hastings algorithm]]
 %%
