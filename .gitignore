@@ -1,8 +1,16 @@
-# Ignore R files
+# macOS / editors
+.DS_Store
+.Rhistory
+# Obsidian per-device state
+content/.obsidian/workspace*.json
+content/.obsidian/cache
+# Old bookdown sources kept locally only (archived in ../DigitalGarden_ARCHIVE_2026-12-22)
+*.Rmd
+*.ipynb
 *.RData
 *.log
 *.tmp
-.Rhistory
-*.Rmd
-*.ipynb
-
+# Quartz local build output
+public/
+.quartz/
+node_modules/
