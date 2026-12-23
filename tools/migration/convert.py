@@ -84,6 +84,15 @@ patch[316] = ["**Figure 3 CXCR3 expressed on CD8+ T-cells is required for anti-P
               "![ ](images/Chow2019/Fig3.jpg)", "", raw[315]]
 FIXES.append("L316-326 (Journal Club, Chow 2019): captions were shifted by one (no 'Figure 3' caption; Fig7.jpg never embedded). Each caption now has its own image, and the missing Figure 3 caption was added with the paper's legend title from PMC6527362.")
 
+# Chow 2019 prose: two figure numbers don't match the captions (approved by
+# the user, 2026-12-23). The epigenetic-modulator result is Figure 6, and
+# CD103+ DC-derived CXCL9 is Figure 5.
+for _n, _old, _new in [(330, "to PD-1 immunotherapy (Figure 7).", "to PD-1 immunotherapy (Figure 6)."),
+                       (334, "through chemokine CXCR3 (Figure 3)", "through chemokine CXCR3 (Figure 5)")]:
+    assert raw[_n - 1].count(_old) == 1, (_n, raw[_n - 1][-200:])
+    patch[_n] = [raw[_n - 1].replace(_old, _new)]
+FIXES.append("L330 and L334 (Journal Club, Chow 2019 prose): 'epigenetically modulated … (Figure 7)' changed to Figure 6, and 'CD103+ Dendritic cells … through chemokine CXCR3 (Figure 3)' changed to Figure 5, to match the figure captions. Approved by the user.")
+
 # L8143 '<!--' .. L8365 '-->' wraps everything from C++ to the end: it was never
 # shown on the old site. Drop the delimiters; every note from there is a draft.
 assert raw[8142].strip() == "<!--" and raw[8364].strip() == "-->", (raw[8142], raw[8364])

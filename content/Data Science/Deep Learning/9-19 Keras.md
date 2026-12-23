@@ -3,6 +3,7 @@ title: "9/19 Keras"
 tags:
   - data-science
   - deep-learning
+maturity: seedling
 source: index.rmd L7664-7666
 ---
 

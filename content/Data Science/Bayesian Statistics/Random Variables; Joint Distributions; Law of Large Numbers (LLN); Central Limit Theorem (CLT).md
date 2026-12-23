@@ -3,6 +3,7 @@ title: "Random Variables; Joint Distributions; Law of Large Numbers (LLN); Centr
 tags:
   - data-science
   - bayesian-statistics
+maturity: seedling
 source: index.rmd L5582-5585
 ---
 

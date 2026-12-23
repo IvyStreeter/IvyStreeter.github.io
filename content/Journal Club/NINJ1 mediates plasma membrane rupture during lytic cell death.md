@@ -4,6 +4,7 @@ aliases:
   - ninj1-mediates-plasma-membrane-rupture-during-lytic-cell-death
 tags:
   - journal-club
+maturity: budding
 source: index.rmd L63-139
 ---
 

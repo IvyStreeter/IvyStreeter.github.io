@@ -3,6 +3,7 @@ title: "Graphs Neural Networks (GNNs)"
 tags:
   - data-science
   - deep-learning
+maturity: seedling
 source: index.rmd L7697-7699
 ---
 

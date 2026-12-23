@@ -28,6 +28,8 @@ jobs:
       # Old bookdown URLs that Quartz can't redirect: their address is a
       # folder page (journal-club/, data-science/), so aliases are skipped.
       - run: cp redirects/*.html "${{ steps.quartz.outputs.output }}/"
+      # Icons for each note's maturity: property (seedling, budding, evergreen)
+      - run: python3 -I tools/garden/maturity_css.py content "${{ steps.quartz.outputs.output }}"
       - uses: actions/upload-pages-artifact@v5
         with:
           path: ${{ steps.quartz.outputs.output }}

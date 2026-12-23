@@ -3,6 +3,7 @@ title: "Autoencoders, Variational Autoencoders and Manifold Hypothesis"
 tags:
   - data-science
   - deep-learning
+maturity: seedling
 source: index.rmd L7676-7678
 ---
 

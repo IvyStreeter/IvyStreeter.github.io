@@ -3,6 +3,7 @@ title: "Exponential Family; Frequentist Confidence Interval; Bayesian (Credible)
 tags:
   - data-science
   - bayesian-statistics
+maturity: seedling
 source: index.rmd L5590-5601
 ---
 
