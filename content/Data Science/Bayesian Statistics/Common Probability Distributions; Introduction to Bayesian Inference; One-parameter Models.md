@@ -3,6 +3,7 @@ title: "Common Probability Distributions; Introduction to Bayesian Inference; On
 tags:
   - data-science
   - bayesian-statistics
+maturity: seedling
 source: index.rmd L5586-5589
 ---
 

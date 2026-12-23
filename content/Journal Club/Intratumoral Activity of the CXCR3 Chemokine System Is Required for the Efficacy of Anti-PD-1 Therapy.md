@@ -4,6 +4,7 @@ aliases:
   - intratumoral-activity-of-the-cxcr3-chemokine-system-is-required-for-the-efficacy-of-anti-pd-1-therapy
 tags:
   - journal-club
+maturity: budding
 source: index.rmd L300-345
 ---
 
@@ -39,11 +40,11 @@ Affiliations with Harvard Medical School
 
 **Summary, novelty, and main findings:**
 
-PD-1 immunotherapy revolutionized immunology by exploiting a conical immune system function to broadly kill a variety of cancers. However, PD-1 immunotherapy only works in a subset of patients, highlighting the need to understand the regulators and activators of the immune system. CXCR3 chemokine was identified as a biomarker for anti-PD-1 treatment. CXCR3 is necessary for an anti-PD-1 response that is not due to the intratumoral CD8 T-cells present (Figure 1 and 2). CXCR3 is necessary for anti-PD-1 CD8 T-cell activation and response (Figure 3). Additionally, the response of CXCR3 deficient mice behaved like exhausted T-cells with expression of exhaustion specific receptors (Figure 3). A chemokine and ligand relationship was identified (CXCR3 on T Cells and CXCL9 on CD103+ DC) in correlation with decreased efficacy of anti-PD-1 treatment (Figure 4, 5, and 6). Non-responding tumors were then epigenetically modulated to become responders to PD-1 immunotherapy (Figure 7).
+PD-1 immunotherapy revolutionized immunology by exploiting a conical immune system function to broadly kill a variety of cancers. However, PD-1 immunotherapy only works in a subset of patients, highlighting the need to understand the regulators and activators of the immune system. CXCR3 chemokine was identified as a biomarker for anti-PD-1 treatment. CXCR3 is necessary for an anti-PD-1 response that is not due to the intratumoral CD8 T-cells present (Figure 1 and 2). CXCR3 is necessary for anti-PD-1 CD8 T-cell activation and response (Figure 3). Additionally, the response of CXCR3 deficient mice behaved like exhausted T-cells with expression of exhaustion specific receptors (Figure 3). A chemokine and ligand relationship was identified (CXCR3 on T Cells and CXCL9 on CD103+ DC) in correlation with decreased efficacy of anti-PD-1 treatment (Figure 4, 5, and 6). Non-responding tumors were then epigenetically modulated to become responders to PD-1 immunotherapy (Figure 6).
 
 **Most important figures:**
 
-The most important figures highlight that CXCL9 CD103+ Dendritic cells play an important part in eliciting a CD8 T-cell tumor response through chemokine CXCR3 (Figure 3) and that the immune system can be epigenetically modulated to perform a CXCL9-CXCLR3 interaction (Figure 6). 
+The most important figures highlight that CXCL9 CD103+ Dendritic cells play an important part in eliciting a CD8 T-cell tumor response through chemokine CXCR3 (Figure 5) and that the immune system can be epigenetically modulated to perform a CXCL9-CXCLR3 interaction (Figure 6). 
 
 **Holes of the paper:**
 This paper was thorough, and I had trouble identifying possible holes or assumptions.

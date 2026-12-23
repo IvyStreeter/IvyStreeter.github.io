@@ -14,10 +14,13 @@ configuration:
   # Quartz's default turns on Plausible analytics; this site has no account.
   analytics: null
 plugins:
-  # aliases only hold old bookdown addresses for redirects; don't show them
+  # aliases only hold old bookdown addresses for redirects; don't show them.
+  # maturity (seedling, budding, evergreen) is shown; its icon comes from
+  # tools/garden/maturity_css.py
   - source: "@quartz-community/note-properties"
     enabled: true
     options:
+      includedProperties: [description, tags, maturity]
       excludedProperties: [aliases]
   # The old bookdown site rendered math with MathJax; keep the same engine.
   - source: "@quartz-community/latex"

@@ -4,6 +4,7 @@ tags:
   - data-science
   - bayesian-statistics
   - normal-model
+maturity: seedling
 source: index.rmd L5770-5793
 ---
 

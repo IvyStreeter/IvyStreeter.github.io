@@ -3,6 +3,7 @@ title: "Convolutional Neural Networks (CNNs)"
 tags:
   - data-science
   - deep-learning
+maturity: seedling
 source: index.rmd L7667-7669
 ---
 
