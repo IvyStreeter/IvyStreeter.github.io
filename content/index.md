@@ -5,7 +5,7 @@ aliases:
 source: index.rmd L42-56
 ---
 
-*Perpetually trying to remember what I forgot*
+*"You have to water the flowers you want to grow."* — Stephen R. Covey
 
 
 **About the Digital Garden**

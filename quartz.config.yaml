@@ -3,6 +3,34 @@
 # defaults are listed here.
 extends: default
 configuration:
+  theme:
+    fontOrigin: local
+    cdnCaching: false
+    typography:
+      header: Inter
+      body: Inter
+      code: Menlo
+    colors:
+      lightMode:
+        light: "#F7FAF8"
+        lightgray: "#C8D4CD"
+        gray: "#55615A"
+        darkgray: "#262D29"
+        dark: "#131715"
+        secondary: "#2E5E47"
+        tertiary: "#1F4432"
+        highlight: "rgba(220, 232, 225, 0.56)"
+        textHighlight: "rgba(220, 232, 225, 0.85)"
+      darkMode:
+        light: "#111312"
+        lightgray: "#262E2A"
+        gray: "#8B9690"
+        darkgray: "#C8D0CC"
+        dark: "#F2F5F3"
+        secondary: "#7AA88F"
+        tertiary: "#93BEA6"
+        highlight: "rgba(27, 44, 35, 0.72)"
+        textHighlight: "rgba(46, 94, 71, 0.42)"
   pageTitle: "Ivy's Digital Garden"
   baseUrl: ivystreeter.github.io
   ignorePatterns:
