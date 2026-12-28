@@ -94,3 +94,142 @@ article ul li,
   line-height: 1.35;
   margin: 0.3rem 0;
 }
+
+// --- Portfolio theme parity (Muted Botanical Emerald #5) ---
+// Same type as the portfolio. The names in quartz.config.yaml only draw the social preview images.
+$sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+html {
+  --titleFont: #{$sans};
+  --headerFont: #{$sans};
+  --bodyFont: #{$sans};
+  --font-text: #{$sans};
+  --font-interface: #{$sans};
+  --codeFont: ui-monospace, SFMono-Regular, Menlo, Monaco, monospace;
+}
+// Quartz loads a later sheet that names one heading font with no fallback, which can turn headings serif.
+:root :is(h1, h2, h3, h4, h5, h6) { font-family: var(--headerFont); }
+::selection {
+  background: var(--highlight);
+  color: var(--dark);
+}
+
+article a:not(.anchor), .backlinks a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--gray);
+  text-underline-offset: 0.24em;
+  transition: text-decoration-color 150ms ease;
+
+  &:hover, &:focus-visible {
+    text-decoration-color: var(--secondary);
+  }
+}
+
+article {
+  overflow-wrap: anywhere;
+
+  pre, table, th, td, .callout {
+    border: 1px solid var(--lightgray);
+  }
+  blockquote { border-inline-start: 2px solid var(--lightgray); }
+  pre, .table-container, table:not(.table-container > table) {
+    max-width: 100%;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+  }
+  pre { box-sizing: border-box; }
+
+  // Wide MathJax output scrolls inside its own box, not the whole page.
+  mjx-container.MathJax {
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    > svg { flex-shrink: 0; }
+  }
+  // Inline math can't scroll, so an over-long formula scales down to fit.
+  .math-inline > mjx-container.MathJax > svg { max-width: 100%; }
+}
+
+// Search and tag hovers: the default --lightgray fill is too close to the text in dark mode.
+.search .result-card:is(:hover, :focus, .focus),
+.search .tag-suggestion-item:is(:hover, .active) {
+  background: var(--highlight);
+  p { color: var(--darkgray); }
+}
+// Matches: the default fill is too dark behind light-mode text.
+.search .search-layout .highlight,
+.search .search-preview > .preview-container .highlight {
+  color: var(--dark);
+  background: var(--textHighlight);
+  box-shadow: inset 0 -2px var(--secondary);
+  border-radius: 0;
+}
+
+// Match the Quartz body, heading, accent, hover and muted colors in both Shiki themes.
+code span[data-token-type] {
+  --shiki-light: #262D29 !important;
+  --shiki-dark: #C8D0CC !important;
+}
+@each $type, $light, $dark in (
+  ("keyword", #131715, #F2F5F3),
+  ("operator", #131715, #F2F5F3),
+  ("string", #2E5E47, #7AA88F),
+  ("property", #1F4432, #93BEA6),
+  ("value", #2E5E47, #7AA88F),
+  ("function", #1F4432, #93BEA6),
+  ("comment", #55615A, #8B9690),
+) {
+  code span[data-token-type="#{$type}"] {
+    --shiki-light: #{$light} !important;
+    --shiki-dark: #{$dark} !important;
+  }
+}
+code span[data-token-type="keyword"] { font-weight: 600; }
+code span[data-token-type="comment"] { font-style: italic; }
+pre > code > [data-line]::before { color: var(--gray); }
+
+@media (max-width: 800px), (pointer: coarse) {
+  .center, article, .breadcrumb-element { min-width: 0; }
+  .breadcrumb-container { flex-wrap: wrap; }
+  .search input, input.search-bar, #search-bar { font-size: 16px; }
+  nav a, nav button, .explorer button, .explorer-content a,
+  .breadcrumb-element a, .search-button, .darkmode, .readermode {
+    box-sizing: border-box;
+    min-height: 44px;
+  }
+  .breadcrumb-element a { line-height: 44px; }
+  .explorer-content .folder-button { display: flex; align-items: center; }
+  .darkmode, .readermode {
+    width: 44px;
+    svg { left: calc(50% - 10px); }
+  }
+  .graph > .graph-outer > .global-graph-icon { width: 44px; height: 44px; margin: 0; padding: 12px; }
+  .note-properties .note-properties-header { min-height: 44px; }
+  .note-properties .multi-select-pill a.tag-link {
+    display: inline-block;
+    padding-block: 5px;
+  }
+  footer a, .backlinks a, .page-title a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  .explorer-content li.nav-file > a.nav-file-title { align-content: center; }
+  article table:not(.table-container > table) { display: block; }
+}
+
+@media (max-width: 800px) {
+  // Leaves room for 44px header buttons at 320px.
+  .page-title { font-size: 1.15rem; line-height: 1.2; }
+  // Keeps the open menu's first folder clear of the menu button.
+  .explorer-content > ul { margin-top: 2.5rem; }
+}
+@media (max-width: 480px) {
+  // Icon only; the button keeps its aria-label.
+  .search .search-button {
+    width: 44px;
+    min-width: 44px;
+    justify-content: center;
+    p { display: none; }
+  }
+}

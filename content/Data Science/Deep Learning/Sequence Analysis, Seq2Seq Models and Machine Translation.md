@@ -3,6 +3,7 @@ title: "Sequence Analysis, Seq2Seq Models and Machine Translation"
 tags:
   - data-science
   - deep-learning
+maturity: seedling
 source: index.rmd L7685-7687
 ---
 

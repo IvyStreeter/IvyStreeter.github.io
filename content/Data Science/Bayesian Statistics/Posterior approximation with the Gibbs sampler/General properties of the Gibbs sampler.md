@@ -4,6 +4,7 @@ tags:
   - data-science
   - bayesian-statistics
   - posterior-approximation-with-the-gibbs-sampler
+maturity: budding
 source: index.rmd L6378-6439
 ---
 

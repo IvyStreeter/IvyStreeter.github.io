@@ -3,6 +3,7 @@ title: "9/12 Gradient Descent and Back Propagation"
 tags:
   - data-science
   - deep-learning
+maturity: seedling
 source: index.rmd L7648-7663
 ---
 

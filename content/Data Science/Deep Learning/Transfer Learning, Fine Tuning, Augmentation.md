@@ -3,6 +3,7 @@ title: "Transfer Learning, Fine Tuning, Augmentation"
 tags:
   - data-science
   - deep-learning
+maturity: seedling
 source: index.rmd L7673-7675
 ---
 

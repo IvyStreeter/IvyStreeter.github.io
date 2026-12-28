@@ -10,10 +10,15 @@ for f in mds:
     # crosslink.py wraps existing words in [[target|words]]: compare the words
     vault += norm(re.sub(r"(?<!!)\[\[[^\]|]*\|([^\]]*)\]\]", r"\1", open(f, encoding="utf-8").read()))
 miss = []
+# wording changes the user approved (see convert.py): check the new wording
+EDITS = {330: [("(Figure 7).", "(Figure 6).")], 334: [("CXCR3 (Figure 3)", "CXCR3 (Figure 5)")]}
 src = open(os.path.join(REPO, "index.rmd"), encoding="utf-8").read().split("\n")
+for _n, _e in EDITS.items():
+    for _a, _ in _e: assert src[_n - 1].count(_a) == 1, (_n, _a)
 yaml_end = [i for i, l in enumerate(src) if l.strip() == "---"][1]
 for i, l in enumerate(src, 1):
     if i <= yaml_end + 1: continue
+    for a, b in EDITS.get(i, []): l = l.replace(a, b)
     t = re.sub(r"^```\{(\w+)[^}]*\}", r"\1", l.strip())
     t = re.sub(r"\{(\.unnumbered|-)\}", "", t)
     t = re.sub(r"!\[\s*\]\(images/", "attachments/", t)

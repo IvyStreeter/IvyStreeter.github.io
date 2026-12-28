@@ -4,6 +4,7 @@ tags:
   - data-science
   - bayesian-statistics
   - normal-model
+maturity: budding
 source: index.rmd L5878-5922
 ---
 

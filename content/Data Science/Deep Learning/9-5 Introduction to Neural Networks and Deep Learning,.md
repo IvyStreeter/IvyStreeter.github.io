@@ -3,6 +3,7 @@ title: "9/5 Introduction to Neural Networks and Deep Learning,"
 tags:
   - data-science
   - deep-learning
+maturity: seedling
 source: index.rmd L7644-7647
 ---
 
